@@ -1,0 +1,23 @@
+{
+  "raw_template": {
+    "header": "Festive picks just for you",
+    "body": "Hi {{name}}, want curated picks under ₹199?",
+    "footer": "Reply 'STOP' to unsubscribe",
+    "buttons": [
+      {
+        "type": "url",
+        "text": "Shop now",
+        "url": "https://brand.com/deals"
+      }
+    ]
+  },
+  "brand_context": {
+    "brand": "DemoBrand",
+    "tone": "witty"
+  },
+  "variables": [
+    "{{name}}"
+  ],
+  "frame_image_url": null,
+  "gupshup_logo_url": "https://your-cdn.com/gupshup.svg"
+}

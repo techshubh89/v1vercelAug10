@@ -1,0 +1,17 @@
+{
+  "name": "wa-template-enhancer-gupshup",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Marketing-only WhatsApp template enhancer API (Gupshup-only branding, Vercel-ready).",
+  "license": "MIT",
+  "scripts": {
+    "dev": "vercel dev",
+    "build": "echo \"Nothing to build for serverless function\"",
+    "start": "vercel dev"
+  },
+  "devDependencies": {
+    "@vercel/node": "3.2.20",
+    "typescript": "5.5.4"
+  }
+}
